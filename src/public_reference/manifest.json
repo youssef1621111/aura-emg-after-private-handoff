@@ -1,0 +1,15 @@
+{
+  "code_version": "sanitized-train23-excluded-2026-12-01",
+  "sha256": {
+    "aura_io.py": "c8ebde5f971c1b4a0114d10efa14099e078dc45a52e683bfa6a678591e113b3c",
+    "prepare_clean.py": "ffec75d294d666c15ce5fa949b67445e0cee9a14ee3aca8522f20fc6b77dcbc0",
+    "feats3.py": "18df7be41f4edd22651fea78a0bc329c454e21dd85400a5fb23dc5b0be8f9714",
+    "cov_feats.py": "6f601e3c848f4049e12a5ce67e1cfe5a6c2729077b48ce167e49e41809c19785",
+    "cov_ms.py": "af1a6c1413243d43509f5fa97a0e93fa4423420d8ea1f72e87ee1e5cd713b8cf",
+    "csp_feats.py": "196d3c868fcd8362ec6f467a8eae0ea25daecb23886b77637d52a9582d47e915",
+    "batch_solution.py": "e88a5a63c9171c5b376e4044ca7dd0983a7bb25cc27893eb49c9f5b82fa853ca",
+    "run_solution.py": "f3f9d365edf7172137f819825d705dbee5bdf42ff7cd1f55595220dcad530318",
+    "requirements.txt": "81f22614706ff93f2c6ed1259dbd405e5a510080b8dc6c4f094b06fd2aa4b616",
+    "LICENSE": "0e12a9d715860982f3f2c4301fe04eed3bf871ca51c2bccc368d3457a435c926"
+  }
+}

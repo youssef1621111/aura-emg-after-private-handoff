@@ -1,0 +1,22 @@
+# Do not publish competition data or derived artifacts
+/data/**
+*.xlsx
+*.xls
+*.parquet
+*.npz
+*.npy
+*.joblib
+*.pkl
+*.pickle
+submission*.csv
+probabilities*.csv
+sample_submission.csv
+runs/**
+reference_source/**
+.env
+.env.*
+*token*
+*secret*
+__pycache__/
+*.py[cod]
+!data/README.md
